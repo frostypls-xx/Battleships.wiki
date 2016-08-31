@@ -70,4 +70,6 @@ Mono:
 >         }
 >     }
 
-The use of this as a prefix makes code no harder to read, but makes it _immediately_ obvious that you are modifying a member of the current class _without_ having to remember the naming convention used.
+The use of this as a prefix makes code no harder to read, but makes it _immediately_ obvious that you are modifying a member of the current class _without_ having to remember the naming convention used. _Always_ use the `this.` prefix for class members.
+
+### Other than that, Mono is fantastic. Go nuts.
