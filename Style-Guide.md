@@ -1,5 +1,3 @@
-## Style Guide
-
 For this project, we will be using a _modified_ version of the [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/#style-guidelines). Mono is great, but they do a few things I disagree with. Except where _directly specified_ all code formatting will use the Mono Guidelines.
 
 Exceptions:
