@@ -1,4 +1,4 @@
-For this project, we will be using a _modified_ version of the [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/#style-guidelines). Mono is great, but they do a few things I disagree with. Except where _directly specified_ all code formatting will use the Mono Guidelines.
+For this project, we will be using a _modified_ version of the [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/#style-guidelines). Mono is great, but they do a few things I disagree with. Except where _directly specified_ all code formatting will use the Mono Guidelines. Anyone who disagrees can fight me.
 
 Exceptions:
 
@@ -28,7 +28,7 @@ and
     if (a);
         code ();
 
-Are virtually indistinguishable visually. The second block will always execute the code (); statement as the if (a); statement is terminated immediately. This is tricky to debug, and is easily avoided with brackets.
+Are virtually indistinguishable. The second block will always execute the `code ();` statement as the `if (a);` statement is terminated immediately. This is annoying to debug, and is easily avoided with brackets.
 
 ### This
 
