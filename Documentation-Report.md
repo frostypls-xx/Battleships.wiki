@@ -1,3 +1,5 @@
+The majority of game source files are well documented. The files listed below as “Partly” are missing a few document blocks on a function or two, or require a more fleshed out summary. So these files will need to be rectified.
+
 | File                                | Is Documented? |
 |-------------------------------------|----------------|
 |    /src/DeploymentController.vb     |    Yes         |
@@ -26,5 +28,3 @@
 |    /src/Model/ShipName.vb           |    Partly      |
 |    /src/Model/Tile.vb               |    Yes         |
 |    /src/Model/TileView.vb           |    Yes         |
-
-The majority of game source files are well documented. The files listed above as “Partly” are missing a few document blocks on a function or two, or require a more fleshed out summary. So these files will need to be rectified once converted to C#.
