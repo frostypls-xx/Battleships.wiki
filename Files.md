@@ -1,4 +1,5 @@
-DEPLOYMENTCONTROLLER.VB	The DeploymentController controls the player’s actions during the deployment phase.
+DEPLOYMENTCONTROLLER.VB	
+The DeploymentController controls the player’s actions during the deployment phase.
  	
 DICOVERYCONTROLLER	The battle phase is handled by the DiscoveryController. 
 	
